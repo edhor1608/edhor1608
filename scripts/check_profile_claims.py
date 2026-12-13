@@ -17,34 +17,17 @@ class ClaimCheck:
 
 
 REQUIRED = (
-    ClaimCheck("vivenu-current-role", r"Software engineer at \[vivenu\]\(https://vivenu\.com\)", "The profile should identify the current vivenu SWE role near the top."),
-    ClaimCheck("catch-hook", r"## Now.*not that I use AI; it is that I track where it changes the shape of the work", "The profile should open with a real hook, not a generic start table."),
-    ClaimCheck("current-work", r"## Current Work", "The profile should show current work before deep telemetry."),
-    ClaimCheck("active-private-builder", r"private projects|private systems|public and private repos|private product", "The profile should show private/public builder activity."),
-    ClaimCheck("project-links", r"https://github\.com/edhor1608/pi-tools.*https://github\.com/edhor1608/qwer-q.*https://github\.com/edhor1608/passepartout", "The profile should link important public projects and sites."),
-    ClaimCheck("systems-overview", r"## How I Build", "The profile should include an overview of technologies and workflow."),
-    ClaimCheck("codex-app-default", r"Codex App.*default lane|Using the Codex App for most work", "Codex App should be the default lane."),
-    ClaimCheck("codex-why", r"stable, long-running|long-running coding work|feature velocity", "The profile should explain why Codex is the default."),
-    ClaimCheck("pi-raw-custom", r"Pi.*clean/raw|Pi.*raw/custom|cleaner/rawer harness", "Pi should be framed as raw/custom tooling."),
-    ClaimCheck("gpt-image-ui", r"GPT Image.*UI|UI-heavy work.*GPT Image", "GPT Image should cover UI/visual work."),
-    ClaimCheck("latest-gpt-image", r"gpt-image-2", "The current GPT Image model context should be present."),
-    ClaimCheck("cursor-pro", r"Cursor Pro", "Cursor Pro should be active editor-side AI."),
-    ClaimCheck("claude-through-cursor", r"Claude.*Cursor|Cursor.*Claude", "Current Claude access should go through Cursor."),
-    ClaimCheck("claude-historical", r"Claude.*historical|historical.*Claude", "Standalone Claude should be historical."),
-    ClaimCheck("opencode-not-active", r"Opencode Go.*historical|historical.*Opencode Go", "Opencode Go should not be active."),
-    ClaimCheck("activity-counters", r"952.*Codex|17\.\d+B|2,399.*contributions", "The profile should show activity counters."),
-    ClaimCheck("dashboard", r"## AI Snapshot", "The profile should include the AI/GitHub dashboard."),
-    ClaimCheck("history", r"2026-05.*2026-04.*2026-03", "The profile should show history or trends, not just current totals."),
-    ClaimCheck("markdown-visuals", r"!\[.*?\]\(https://img\.shields\.io|<table>|<details>", "The profile should include useful Markdown visual affordances."),
-    ClaimCheck("connect-links", r"## Connect", "The profile should include public connection links."),
-    ClaimCheck("linkedin-link", r"https://www\.linkedin\.com/in/jonas-rohde/", "The profile should link the public LinkedIn profile."),
+    ClaimCheck("current-role", r"Software Engineer.*AI & Data.*\[vivenu\]\(https://vivenu\.com\)", "Name the current role and employer."),
+    ClaimCheck("website", r"\]\(https://edhor\.me/\)", "Link the personal website."),
+    ClaimCheck("linkedin", r"\]\(https://www\.linkedin\.com/in/jonas-rohde/\)", "Link the LinkedIn profile."),
+    ClaimCheck("agent-tooling", r"\]\(https://github\.com/edhor1608/pi-tools(?:/[^)]*)?\)", "Link the agent tooling."),
+    ClaimCheck("photography", r"\]\(https://github\.com/edhor1608/passepartout(?:/[^)]*)?\)", "Link the photography project."),
+    ClaimCheck("writing", r"\]\(https://edhor\.me/blog/[^)]+\)", "Include a published field report."),
 )
 
 BANNED = (
-    ClaimCheck("claude-code-badge", r"Claude_Code", "Top badge should not imply standalone Claude Code is active."),
-    ClaimCheck("old-claude-model", r"Opus 4\.6", "Old Claude setup should not be current profile copy."),
-    ClaimCheck("old-codex-default", r"Codex.*GPT-5\.4.*default|GPT-5\.4.*Codex.*default", "Codex default should not drift back to GPT-5.4."),
-    ClaimCheck("opencode-active-default", r"Opencode Go[^\n]*(active default|default lane)|(active default|default lane)[^\n]*Opencode Go", "Opencode Go should not be presented as active."),
+    ClaimCheck("private-work", r"github\.com/vivenu/|/Users/|/home/", "Keep private work links and local paths out of the public profile."),
+    ClaimCheck("stale-telemetry", r"952 tracked Codex|17\.47B|2026-05-21", "Remove the old usage snapshot."),
 )
 
 
