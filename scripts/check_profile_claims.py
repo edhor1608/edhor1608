@@ -20,7 +20,8 @@ REQUIRED = (
     ClaimCheck("current-role", r"Software Engineer.*AI & Data.*\[vivenu\]\(https://vivenu\.com\)", "Name the current role and employer."),
     ClaimCheck("website", r"\]\(https://edhor\.me/\)", "Link the personal website."),
     ClaimCheck("linkedin", r"\]\(https://www\.linkedin\.com/in/jonas-rohde/\)", "Link the LinkedIn profile."),
-    ClaimCheck("agent-tooling", r"\]\(https://github\.com/edhor1608/pi-tools(?:/[^)]*)?\)", "Link the agent tooling."),
+    ClaimCheck("agent-tooling", r"\]\(https://github\.com/edhor1608/edhor-stack(?:/[^)]*)?\)", "Link the agent tooling."),
+    ClaimCheck("agent-usage", r"\]\(docs/agent-usage\.md\)", "Link the usage breakdown."),
     ClaimCheck("photography", r"\]\(https://github\.com/edhor1608/passepartout(?:/[^)]*)?\)", "Link the photography project."),
     ClaimCheck("writing", r"\]\(https://edhor\.me/blog/[^)]+\)", "Include a published field report."),
 )
