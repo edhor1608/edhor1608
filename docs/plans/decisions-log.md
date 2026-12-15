@@ -535,3 +535,7 @@ Restructure the README to:
 - The profile is now structurally closer to the steipete-inspired direction
 - The AI and dashboard sections remain intact, so depth is preserved below the fold
 - Future refinements should now focus on copy polish and section trimming rather than major structure changes
+
+## 2026-12-15 · Agent usage across two computers
+
+Report T3-managed delegations and changes of coding tool on the profile. Keep per-tool counters and their definitions in the [usage report](../agent-usage.md). T3 and the underlying tools can record the same work, and Cursor ACP metadata files can exist without a conversation. A combined session count would double-count activity.
